@@ -1,10 +1,10 @@
-﻿const {
+const {
   esCorreoValido,
   validarContrasena,
   calcularTotalConIva,
   aplicarDescuento,
   formatearMonedaMXN
-} = require("../src/appLogic");
+} = require("../src/applogic");
 
 describe("Pruebas unitarias - Logica de aplicacion web", () => {
   test("1. Valida correctamente correos electronicos con formato correcto e incorrecto", () => {
