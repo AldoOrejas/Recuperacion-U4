@@ -1,0 +1,13 @@
+{
+  "name": "recuperacion-u4",
+  "version": "1.0.0",
+  "description": "Recuperacion U4 - Desarrollo Web Integral",
+  "main": "src/appLogic.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node src/server.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
